@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-maya2-tts"
 description = "Maya2 Native text to speech for ComfyUI: English and 11 Indian languages, voice cloning and multi-speaker dialogue. Unofficial."
-version = "1.0.0"
+version = "1.1.0"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = [

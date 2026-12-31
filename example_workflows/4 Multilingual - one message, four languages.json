@@ -1,0 +1,730 @@
+{
+ "last_node_id": 15,
+ "last_link_id": 13,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "MarkdownNote",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    300
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "## One message in four languages\n\n1. Write the message in each language. Maya2 speaks text but does **not** translate it.\n2. Change `language` to any of the 12 supported ones.\n3. Press **Run**. Each language is saved separately, and **All languages** joins them.\n\nUsing the same voice in every node keeps the speaker consistent."
+   ],
+   "title": "How to use",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 2,
+   "type": "Maya2TTS",
+   "pos": [
+    460,
+    0
+   ],
+   "size": [
+    400,
+    400
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      1,
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2TTS"
+   },
+   "widgets_values": [
+    "नमस्ते! हमारे channel पर आपका स्वागत है।",
+    "Hindi",
+    "Ahana",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Hindi"
+  },
+  {
+   "id": 3,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    460,
+    450
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_hindi",
+    "flac"
+   ],
+   "title": "Save Hindi"
+  },
+  {
+   "id": 4,
+   "type": "Maya2TTS",
+   "pos": [
+    920,
+    0
+   ],
+   "size": [
+    400,
+    400
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      2,
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2TTS"
+   },
+   "widgets_values": [
+    "Hello! Welcome to our channel.",
+    "English",
+    "Ahana",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "English"
+  },
+  {
+   "id": 5,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    920,
+    450
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_english",
+    "flac"
+   ],
+   "title": "Save English"
+  },
+  {
+   "id": 6,
+   "type": "Maya2TTS",
+   "pos": [
+    460,
+    660
+   ],
+   "size": [
+    400,
+    400
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      3,
+      8
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2TTS"
+   },
+   "widgets_values": [
+    "வணக்கம்! எங்கள் சேனலுக்கு உங்களை வரவேற்கிறோம்.",
+    "Tamil",
+    "Ahana",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Tamil"
+  },
+  {
+   "id": 7,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    460,
+    1110
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_tamil",
+    "flac"
+   ],
+   "title": "Save Tamil"
+  },
+  {
+   "id": 8,
+   "type": "Maya2TTS",
+   "pos": [
+    920,
+    660
+   ],
+   "size": [
+    400,
+    400
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      4,
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2TTS"
+   },
+   "widgets_values": [
+    "নমস্কার! আমাদের চ্যানেলে আপনাকে স্বাগতম।",
+    "Bengali",
+    "Ahana",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Bengali"
+  },
+  {
+   "id": 9,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    920,
+    1110
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 4
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_bengali",
+    "flac"
+   ],
+   "title": "Save Bengali"
+  },
+  {
+   "id": 10,
+   "type": "AudioConcat",
+   "pos": [
+    1400,
+    0
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio1",
+     "type": "AUDIO",
+     "link": 5
+    },
+    {
+     "name": "audio2",
+     "type": "AUDIO",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "AudioConcat"
+   },
+   "widgets_values": [
+    "after"
+   ]
+  },
+  {
+   "id": 11,
+   "type": "AudioConcat",
+   "pos": [
+    1400,
+    140
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio1",
+     "type": "AUDIO",
+     "link": 7
+    },
+    {
+     "name": "audio2",
+     "type": "AUDIO",
+     "link": 8
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "AudioConcat"
+   },
+   "widgets_values": [
+    "after"
+   ]
+  },
+  {
+   "id": 12,
+   "type": "AudioConcat",
+   "pos": [
+    1400,
+    280
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio1",
+     "type": "AUDIO",
+     "link": 9
+    },
+    {
+     "name": "audio2",
+     "type": "AUDIO",
+     "link": 10
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      11
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "AudioConcat"
+   },
+   "widgets_values": [
+    "after"
+   ]
+  },
+  {
+   "id": 13,
+   "type": "Maya2FreeMemory",
+   "pos": [
+    1400,
+    420
+   ],
+   "size": [
+    340,
+    40
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 11
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      12,
+      13
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2FreeMemory"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 14,
+   "type": "PreviewAudio",
+   "pos": [
+    1400,
+    510
+   ],
+   "size": [
+    340,
+    100
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 12
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAudio"
+   },
+   "widgets_values": [],
+   "title": "All languages"
+  },
+  {
+   "id": 15,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    1400,
+    670
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 13
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_all_languages",
+    "flac"
+   ],
+   "title": "Save joined"
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   0,
+   3,
+   0,
+   "AUDIO"
+  ],
+  [
+   2,
+   4,
+   0,
+   5,
+   0,
+   "AUDIO"
+  ],
+  [
+   3,
+   6,
+   0,
+   7,
+   0,
+   "AUDIO"
+  ],
+  [
+   4,
+   8,
+   0,
+   9,
+   0,
+   "AUDIO"
+  ],
+  [
+   5,
+   2,
+   0,
+   10,
+   0,
+   "AUDIO"
+  ],
+  [
+   6,
+   4,
+   0,
+   10,
+   1,
+   "AUDIO"
+  ],
+  [
+   7,
+   10,
+   0,
+   11,
+   0,
+   "AUDIO"
+  ],
+  [
+   8,
+   6,
+   0,
+   11,
+   1,
+   "AUDIO"
+  ],
+  [
+   9,
+   11,
+   0,
+   12,
+   0,
+   "AUDIO"
+  ],
+  [
+   10,
+   8,
+   0,
+   12,
+   1,
+   "AUDIO"
+  ],
+  [
+   11,
+   12,
+   0,
+   13,
+   0,
+   "AUDIO"
+  ],
+  [
+   12,
+   13,
+   0,
+   14,
+   0,
+   "AUDIO"
+  ],
+  [
+   13,
+   13,
+   0,
+   15,
+   0,
+   "AUDIO"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "Languages",
+   "bounding": [
+    440,
+    -60,
+    900,
+    1360
+   ],
+   "color": "#3f789e",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "Join, listen, save, free GPU",
+   "bounding": [
+    1380,
+    -60,
+    380,
+    920
+   ],
+   "color": "#a1309b",
+   "font_size": 24,
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.6,
+   "offset": [
+    60,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}

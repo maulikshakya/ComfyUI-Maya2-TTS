@@ -1,0 +1,642 @@
+{
+ "last_node_id": 12,
+ "last_link_id": 12,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "MarkdownNote",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    350
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "## Clone a voice\n\n1. In **Your voice clip**, choose a clean recording of 3-10 seconds: one person, no music.\n2. In **Exact words in the clip**, type precisely what is said. This matters most for quality.\n3. If the clip isn't Hindi, change `reference_language` in both clone nodes.\n4. Write what you want said and press **Run**.\n\nOnly clone voices you have permission to use."
+   ],
+   "title": "How to use",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 2,
+   "type": "LoadAudio",
+   "pos": [
+    0,
+    420
+   ],
+   "size": [
+    340,
+    140
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "maya2_sample_female.wav",
+    null,
+    null
+   ],
+   "title": "Your voice clip",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 3,
+   "type": "TrimAudioDuration",
+   "pos": [
+    0,
+    620
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      2,
+      3,
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TrimAudioDuration"
+   },
+   "widgets_values": [
+    0,
+    10
+   ],
+   "title": "Keep the first 10 seconds"
+  },
+  {
+   "id": 4,
+   "type": "PreviewAudio",
+   "pos": [
+    0,
+    770
+   ],
+   "size": [
+    340,
+    100
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAudio"
+   },
+   "widgets_values": [],
+   "title": "Check the clip"
+  },
+  {
+   "id": 5,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    0,
+    930
+   ],
+   "size": [
+    380,
+    160
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      4,
+      7
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "नमस्ते, आप कैसे हैं? आज मौसम बहुत अच्छा है, और हम सब साथ में घूमने जा रहे हैं।"
+   ],
+   "title": "Exact words in the clip",
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 6,
+   "type": "Maya2VoiceClone",
+   "pos": [
+    460,
+    0
+   ],
+   "size": [
+    420,
+    540
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "reference_audio",
+     "type": "AUDIO",
+     "link": 3
+    },
+    {
+     "name": "reference_text",
+     "type": "STRING",
+     "link": 4,
+     "widget": {
+      "name": "reference_text"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      5,
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2VoiceClone"
+   },
+   "widgets_values": [
+    "नमस्ते! यह मेरी cloned आवाज़ है। अब मैं कोई भी script पढ़ सकती हूँ।",
+    "Hindi",
+    "",
+    "Hindi",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Speak Hindi"
+  },
+  {
+   "id": 7,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    960,
+    0
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_clone_hindi",
+    "flac"
+   ],
+   "title": "Save Hindi"
+  },
+  {
+   "id": 8,
+   "type": "Maya2VoiceClone",
+   "pos": [
+    460,
+    620
+   ],
+   "size": [
+    420,
+    540
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "reference_audio",
+     "type": "AUDIO",
+     "link": 6
+    },
+    {
+     "name": "reference_text",
+     "type": "STRING",
+     "link": 7,
+     "widget": {
+      "name": "reference_text"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      8,
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2VoiceClone"
+   },
+   "widgets_values": [
+    "Hello! This is the same voice, now speaking English.",
+    "English",
+    "",
+    "Hindi",
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Speak English"
+  },
+  {
+   "id": 9,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    960,
+    620
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 8
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_clone_english",
+    "flac"
+   ],
+   "title": "Save English"
+  },
+  {
+   "id": 10,
+   "type": "AudioConcat",
+   "pos": [
+    1400,
+    0
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio1",
+     "type": "AUDIO",
+     "link": 9
+    },
+    {
+     "name": "audio2",
+     "type": "AUDIO",
+     "link": 10
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      11
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "AudioConcat"
+   },
+   "widgets_values": [
+    "after"
+   ]
+  },
+  {
+   "id": 11,
+   "type": "Maya2FreeMemory",
+   "pos": [
+    1400,
+    140
+   ],
+   "size": [
+    340,
+    40
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 11
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2FreeMemory"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 12,
+   "type": "PreviewAudio",
+   "pos": [
+    1400,
+    230
+   ],
+   "size": [
+    340,
+    100
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 12
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAudio"
+   },
+   "widgets_values": [],
+   "title": "Both together"
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   0,
+   3,
+   0,
+   "AUDIO"
+  ],
+  [
+   2,
+   3,
+   0,
+   4,
+   0,
+   "AUDIO"
+  ],
+  [
+   3,
+   3,
+   0,
+   6,
+   0,
+   "AUDIO"
+  ],
+  [
+   4,
+   5,
+   0,
+   6,
+   1,
+   "STRING"
+  ],
+  [
+   5,
+   6,
+   0,
+   7,
+   0,
+   "AUDIO"
+  ],
+  [
+   6,
+   3,
+   0,
+   8,
+   0,
+   "AUDIO"
+  ],
+  [
+   7,
+   5,
+   0,
+   8,
+   1,
+   "STRING"
+  ],
+  [
+   8,
+   8,
+   0,
+   9,
+   0,
+   "AUDIO"
+  ],
+  [
+   9,
+   6,
+   0,
+   10,
+   0,
+   "AUDIO"
+  ],
+  [
+   10,
+   8,
+   0,
+   10,
+   1,
+   "AUDIO"
+  ],
+  [
+   11,
+   10,
+   0,
+   11,
+   0,
+   "AUDIO"
+  ],
+  [
+   12,
+   11,
+   0,
+   12,
+   0,
+   "AUDIO"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "1. Reference voice",
+   "bounding": [
+    -20,
+    -60,
+    420,
+    1170
+   ],
+   "color": "#8A8",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "2. Clone",
+   "bounding": [
+    440,
+    -60,
+    460,
+    1240
+   ],
+   "color": "#3f789e",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "3. Save each",
+   "bounding": [
+    940,
+    -60,
+    380,
+    1240
+   ],
+   "color": "#a1309b",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 4,
+   "title": "4. Listen and free GPU",
+   "bounding": [
+    1380,
+    -60,
+    380,
+    420
+   ],
+   "color": "#b58b2a",
+   "font_size": 24,
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.6,
+   "offset": [
+    60,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}

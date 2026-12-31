@@ -1,0 +1,553 @@
+{
+ "last_node_id": 11,
+ "last_link_id": 9,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "MarkdownNote",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    350
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "## Dialogue with cloned and built-in voices\n\n1. Load a clip for each cloned speaker and type its exact words in the **Maya2 Speaker** node.\n2. The `name` there is the name you use in the script.\n3. Built-in voices such as `Nakul` need no Speaker node.\n4. Write one `Name: words` line per turn.\n\n**More speakers:** add another Maya2 Speaker and connect the last one's `speakers` output to it."
+   ],
+   "title": "How to use",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 2,
+   "type": "LoadAudio",
+   "pos": [
+    460,
+    0
+   ],
+   "size": [
+    340,
+    140
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "maya2_sample_female.wav",
+    null,
+    null
+   ],
+   "title": "Sita: voice clip",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 3,
+   "type": "TrimAudioDuration",
+   "pos": [
+    460,
+    200
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TrimAudioDuration"
+   },
+   "widgets_values": [
+    0,
+    10
+   ],
+   "title": "Keep the first 10 seconds"
+  },
+  {
+   "id": 4,
+   "type": "Maya2Speaker",
+   "pos": [
+    860,
+    0
+   ],
+   "size": [
+    400,
+    300
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "reference_audio",
+     "type": "AUDIO",
+     "link": 2
+    },
+    {
+     "name": "speakers",
+     "type": "MAYA2_SPEAKERS",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MAYA2_SPEAKERS",
+     "type": "MAYA2_SPEAKERS",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2Speaker"
+   },
+   "widgets_values": [
+    "Sita",
+    "नमस्ते, आप कैसे हैं? आज मौसम बहुत अच्छा है, और हम सब साथ में घूमने जा रहे हैं।",
+    "Hindi"
+   ],
+   "title": "Speaker: Sita"
+  },
+  {
+   "id": 5,
+   "type": "LoadAudio",
+   "pos": [
+    460,
+    400
+   ],
+   "size": [
+    340,
+    140
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "maya2_sample_male.wav",
+    null,
+    null
+   ],
+   "title": "Ram: voice clip",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 6,
+   "type": "TrimAudioDuration",
+   "pos": [
+    460,
+    600
+   ],
+   "size": [
+    340,
+    90
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TrimAudioDuration"
+   },
+   "widgets_values": [
+    0,
+    10
+   ],
+   "title": "Keep the first 10 seconds"
+  },
+  {
+   "id": 7,
+   "type": "Maya2Speaker",
+   "pos": [
+    860,
+    400
+   ],
+   "size": [
+    400,
+    300
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "reference_audio",
+     "type": "AUDIO",
+     "link": 4
+    },
+    {
+     "name": "speakers",
+     "type": "MAYA2_SPEAKERS",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MAYA2_SPEAKERS",
+     "type": "MAYA2_SPEAKERS",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2Speaker"
+   },
+   "widgets_values": [
+    "Ram",
+    "नमस्कार, मेरा नाम राम है। मुझे नई जगहें घूमना और लोगों से बातें करना बहुत पसंद है।",
+    "Hindi"
+   ],
+   "title": "Speaker: Ram"
+  },
+  {
+   "id": 8,
+   "type": "Maya2Dialogue",
+   "pos": [
+    1340,
+    0
+   ],
+   "size": [
+    480,
+    680
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "speakers",
+     "type": "MAYA2_SPEAKERS",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2Dialogue"
+   },
+   "widgets_values": [
+    "Nakul: एक सुंदर सुबह, सीता और राम बाज़ार में मिले।\nSita: अरे राम! [pause:300ms] इतने दिनों बाद? कैसे हो?\nRam: मैं ठीक हूँ, सीता। तुम सुनाओ, काम कैसा चल रहा है?\nSita: बहुत अच्छा! चलो, चाय पीते हैं।\nNakul: और दोनों हँसते हुए चाय की दुकान की ओर चल पड़े।",
+    "Hindi",
+    0.35,
+    42,
+    "fixed",
+    0.9,
+    64,
+    1.0,
+    0.8,
+    true,
+    true
+   ],
+   "title": "Script"
+  },
+  {
+   "id": 9,
+   "type": "Maya2FreeMemory",
+   "pos": [
+    1900,
+    0
+   ],
+   "size": [
+    340,
+    40
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      8,
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Maya2FreeMemory"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 10,
+   "type": "PreviewAudio",
+   "pos": [
+    1900,
+    100
+   ],
+   "size": [
+    340,
+    100
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 8
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PreviewAudio"
+   },
+   "widgets_values": [],
+   "title": "Preview"
+  },
+  {
+   "id": 11,
+   "type": "SaveAudioAdvanced",
+   "pos": [
+    1900,
+    260
+   ],
+   "size": [
+    340,
+    150
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 9
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveAudioAdvanced"
+   },
+   "widgets_values": [
+    "audio/maya2_dialogue",
+    "flac"
+   ],
+   "title": "Save"
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   0,
+   3,
+   0,
+   "AUDIO"
+  ],
+  [
+   2,
+   3,
+   0,
+   4,
+   0,
+   "AUDIO"
+  ],
+  [
+   3,
+   5,
+   0,
+   6,
+   0,
+   "AUDIO"
+  ],
+  [
+   4,
+   6,
+   0,
+   7,
+   0,
+   "AUDIO"
+  ],
+  [
+   5,
+   4,
+   0,
+   7,
+   1,
+   "MAYA2_SPEAKERS"
+  ],
+  [
+   6,
+   7,
+   0,
+   8,
+   0,
+   "MAYA2_SPEAKERS"
+  ],
+  [
+   7,
+   8,
+   0,
+   9,
+   0,
+   "AUDIO"
+  ],
+  [
+   8,
+   9,
+   0,
+   10,
+   0,
+   "AUDIO"
+  ],
+  [
+   9,
+   9,
+   0,
+   11,
+   0,
+   "AUDIO"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "Cloned speakers",
+   "bounding": [
+    440,
+    -60,
+    840,
+    800
+   ],
+   "color": "#8A8",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "Conversation",
+   "bounding": [
+    1320,
+    -60,
+    520,
+    800
+   ],
+   "color": "#3f789e",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "Listen, save, free GPU",
+   "bounding": [
+    1880,
+    -60,
+    380,
+    520
+   ],
+   "color": "#a1309b",
+   "font_size": 24,
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.6,
+   "offset": [
+    60,
+    80
+   ]
+  }
+ },
+ "version": 0.4
+}

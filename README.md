@@ -31,9 +31,25 @@ For the Windows portable build, use `..\..\python_embeded\python.exe` in place o
 
 Restart ComfyUI. The first run downloads the models to `ComfyUI/models/maya2`; progress shows in ComfyUI's console.
 
+## Workflows
+
+Ready-made setups with instructions on the canvas, in `example_workflows`. They also appear in ComfyUI's template browser. They use only these nodes and ComfyUI's own.
+
+| Workflow | What it does |
+|---|---|
+| **1 Text to Speech** | Reads one script in three voices, so you can compare and save them |
+| **2 Voice Clone** | Clones a voice from a clip and speaks Hindi and English with it |
+| **3 Dialogue** | A story with a built-in narrator and two cloned speakers |
+| **4 Multilingual** | The same message in four languages, saved separately and joined |
+| **5 Voiceover** | Narration mixed over background music, with a clean voice file too |
+
+Workflows 2, 3 and 5 open with sample audio. Copy the files in `example_inputs` to `ComfyUI/input` to try them as they are, or choose your own files. The sample voices were generated with Maya2, and the music was made for this repository.
+
+Saving uses *Save Audio (Advanced)*, which needs a ComfyUI version from June 2026 or later.
+
 ## Nodes
 
-All are under **audio/Maya2**. There is a workflow for each of the first three in `example_workflows`.
+All are under **audio/Maya2**.
 
 | Node | What it does |
 |---|---|
