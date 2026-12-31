@@ -31,6 +31,16 @@ For the Windows portable build, use `..\..\python_embeded\python.exe` in place o
 
 Restart ComfyUI. The first run downloads the models to `ComfyUI/models/maya2`; progress shows in ComfyUI's console.
 
+## Models
+
+Downloaded automatically on the first run. To download them yourself, put each one in the folder shown, inside `ComfyUI/models/maya2`.
+
+| Model | Folder | Size | License |
+|---|---|---|---|
+| [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (speech model) | `maya2-native` | 5 GB | Apache-2.0 |
+| [kyutai/mimi](https://huggingface.co/kyutai/mimi) (audio codec) | `mimi` | 0.4 GB | CC-BY-4.0 |
+| [speechbrain/spkrec-ecapa-voxceleb](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) (speaker encoder, for cloning) | `spkrec-ecapa-voxceleb` | 0.1 GB | Apache-2.0 |
+
 ## Workflows
 
 Ready-made setups with instructions on the canvas, in `example_workflows`. They also appear in ComfyUI's template browser. They use only these nodes and ComfyUI's own.

@@ -11,7 +11,7 @@
    ],
    "size": [
     380,
-    350
+    380
    ],
    "flags": {},
    "order": 0,
@@ -22,7 +22,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## Dialogue with cloned and built-in voices\n\n1. Load a clip for each cloned speaker and type its exact words in the **Maya2 Speaker** node.\n2. The `name` there is the name you use in the script.\n3. Built-in voices such as `Nakul` need no Speaker node.\n4. Write one `Name: words` line per turn.\n\n**More speakers:** add another Maya2 Speaker and connect the last one's `speakers` output to it."
+    "## Dialogue with cloned and built-in voices\n\n1. Load a clip for each cloned speaker and type its exact words in the **Maya2 Speaker** node.\n2. The `name` there is the name you use in the script.\n3. Built-in voices such as `Nakul` need no Speaker node.\n4. Write one `Name: words` line per turn.\n\n**More speakers:** add another Maya2 Speaker and connect the last one's `speakers` output to it.\n\n---\n**Model:** [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (Apache-2.0). It downloads by itself on the first run, about 5.5 GB, to `ComfyUI/models/maya2`.\n\n**Nodes:** [ComfyUI-Maya2-TTS](https://github.com/maulikshakya/ComfyUI-Maya2-TTS)"
    ],
    "title": "How to use",
    "color": "#432",

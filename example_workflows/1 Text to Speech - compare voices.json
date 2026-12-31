@@ -11,7 +11,7 @@
    ],
    "size": [
     380,
-    330
+    360
    ],
    "flags": {},
    "order": 0,
@@ -22,7 +22,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## Compare voices\n\n1. Type your script once in **Script**.\n2. Pick a voice in each of the three Maya2 nodes.\n3. Press **Run**. Each voice is saved to `output/audio`.\n4. **All three** plays them one after another.\n\nTry a different `seed` for a new reading. Add `[pause:1s]` for a pause.\n\nOnly need one voice? Delete the other two rows and the yellow group, and turn `keep_loaded` off."
+    "## Compare voices\n\n1. Type your script once in **Script**.\n2. Pick a voice in each of the three Maya2 nodes.\n3. Press **Run**. Each voice is saved to `output/audio`.\n4. **All three** plays them one after another.\n\nTry a different `seed` for a new reading. Add `[pause:1s]` for a pause.\n\nOnly need one voice? Delete the other two rows and the yellow group, and turn `keep_loaded` off.\n\n---\n**Model:** [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (Apache-2.0). It downloads by itself on the first run, about 5.5 GB, to `ComfyUI/models/maya2`.\n\n**Nodes:** [ComfyUI-Maya2-TTS](https://github.com/maulikshakya/ComfyUI-Maya2-TTS)"
    ],
    "title": "How to use",
    "color": "#432",

@@ -11,7 +11,7 @@
    ],
    "size": [
     380,
-    300
+    330
    ],
    "flags": {},
    "order": 0,
@@ -22,7 +22,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## One message in four languages\n\n1. Write the message in each language. Maya2 speaks text but does **not** translate it.\n2. Change `language` to any of the 12 supported ones.\n3. Press **Run**. Each language is saved separately, and **All languages** joins them.\n\nUsing the same voice in every node keeps the speaker consistent."
+    "## One message in four languages\n\n1. Write the message in each language. Maya2 speaks text but does **not** translate it.\n2. Change `language` to any of the 12 supported ones.\n3. Press **Run**. Each language is saved separately, and **All languages** joins them.\n\nUsing the same voice in every node keeps the speaker consistent.\n\n---\n**Model:** [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (Apache-2.0). It downloads by itself on the first run, about 5.5 GB, to `ComfyUI/models/maya2`.\n\n**Nodes:** [ComfyUI-Maya2-TTS](https://github.com/maulikshakya/ComfyUI-Maya2-TTS)"
    ],
    "title": "How to use",
    "color": "#432",

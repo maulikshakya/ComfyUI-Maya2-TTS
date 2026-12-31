@@ -11,7 +11,7 @@
    ],
    "size": [
     380,
-    340
+    370
    ],
    "flags": {},
    "order": 0,
@@ -22,7 +22,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## Voiceover with background music\n\n1. Write the narration. The `[pause:2s]` at the start and end lets the music play alone there.\n2. Choose your music. It should be at least as long as the narration, since it isn't looped.\n3. Set how quiet the music is in **Music volume**: -20 is soft, -10 is louder.\n4. Press **Run**. You get the mix and the clean voice as separate files.\n\nOnly use music you have the rights to."
+    "## Voiceover with background music\n\n1. Write the narration. The `[pause:2s]` at the start and end lets the music play alone there.\n2. Choose your music. It should be at least as long as the narration, since it isn't looped.\n3. Set how quiet the music is in **Music volume**: -20 is soft, -10 is louder.\n4. Press **Run**. You get the mix and the clean voice as separate files.\n\nOnly use music you have the rights to.\n\n---\n**Model:** [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (Apache-2.0). It downloads by itself on the first run, about 5.5 GB, to `ComfyUI/models/maya2`.\n\n**Nodes:** [ComfyUI-Maya2-TTS](https://github.com/maulikshakya/ComfyUI-Maya2-TTS)"
    ],
    "title": "How to use",
    "color": "#432",

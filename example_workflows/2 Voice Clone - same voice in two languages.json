@@ -11,7 +11,7 @@
    ],
    "size": [
     380,
-    350
+    380
    ],
    "flags": {},
    "order": 0,
@@ -22,7 +22,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## Clone a voice\n\n1. In **Your voice clip**, choose a clean recording of 3-10 seconds: one person, no music.\n2. In **Exact words in the clip**, type precisely what is said. This matters most for quality.\n3. If the clip isn't Hindi, change `reference_language` in both clone nodes.\n4. Write what you want said and press **Run**.\n\nOnly clone voices you have permission to use."
+    "## Clone a voice\n\n1. In **Your voice clip**, choose a clean recording of 3-10 seconds: one person, no music.\n2. In **Exact words in the clip**, type precisely what is said. This matters most for quality.\n3. If the clip isn't Hindi, change `reference_language` in both clone nodes.\n4. Write what you want said and press **Run**.\n\nOnly clone voices you have permission to use.\n\n---\n**Model:** [maya-research/maya2-native](https://huggingface.co/maya-research/maya2-native) (Apache-2.0). It downloads by itself on the first run, about 5.5 GB, to `ComfyUI/models/maya2`.\n\n**Nodes:** [ComfyUI-Maya2-TTS](https://github.com/maulikshakya/ComfyUI-Maya2-TTS)"
    ],
    "title": "How to use",
    "color": "#432",
