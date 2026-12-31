@@ -1,0 +1,21 @@
+[project]
+name = "comfyui-maya2-tts"
+description = "Maya2 Native text to speech for ComfyUI: English and 11 Indian languages, voice cloning and multi-speaker dialogue. Unofficial."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "transformers>=4.57.3",
+    "speechbrain==1.1.2",
+    "soundfile",
+    "scipy",
+    "pyyaml",
+    "huggingface_hub",
+    "triton-windows; platform_system == 'Windows'",
+]
+
+[tool.comfy]
+DisplayName = "Maya2 TTS"
+
+[project.urls]
+Repository = "https://github.com/maulikshakya/ComfyUI-Maya2-TTS"
